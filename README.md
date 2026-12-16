@@ -141,12 +141,13 @@ HTML • CSS • JavaScript • Node.js • Express.js
 
 ---
 
+
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=arynn3121905&style=for-the-badge&color=blue)
-
-### ⭐ Thanks for visiting my profile ⭐
+<img src="https://komarev.com/ghpvc/?username=arynn3121905&style=for-the-badge&color=7B2CBF" />
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:5EFCE8,100:6C63FF"/>
+<br/>
+
+<img width="100%" src="./assets/night-sky-footer.svg" alt="Thanks for Visiting - Night Sky Footer" />

@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%">
+  <defs>
+    <!-- Matching Night Sky Gradient -->
+    <linearGradient id="footerSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09152E" />
+      <stop offset="35%" stop-color="#1A1042" />
+      <stop offset="70%" stop-color="#0B102E" />
+      <stop offset="100%" stop-color="#030614" />
+    </linearGradient>
+
+    <!-- Aurora Borealis Wave -->
+    <linearGradient id="footerAurora" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9D4EDD" stop-opacity="0" />
+      <stop offset="30%" stop-color="#9D4EDD" stop-opacity="0.32" />
+      <stop offset="65%" stop-color="#00E5FF" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#5EFCE8" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Nebula Glow -->
+    <radialGradient id="footerNebula" cx="25%" cy="40%" r="48%">
+      <stop offset="0%" stop-color="#7B2CBF" stop-opacity="0.32" />
+      <stop offset="55%" stop-color="#1B1464" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#030614" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Moon Glow -->
+    <radialGradient id="footerMoonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E0F7FA" stop-opacity="0.9" />
+      <stop offset="45%" stop-color="#7DF9FF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#7DF9FF" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Shooting Star Trail -->
+    <linearGradient id="footerMeteor" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="100%" stop-color="#7DF9FF" stop-opacity="1" />
+    </linearGradient>
+
+    <!-- Title Gradient -->
+    <linearGradient id="footerTitleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#A5F3FC" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+
+    <!-- Soft Glow Filter -->
+    <filter id="footerGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Night Sky Base -->
+  <rect width="1200" height="220" rx="18" fill="url(#footerSky)" />
+  <rect width="1200" height="220" rx="18" fill="url(#footerNebula)" />
+
+  <!-- Animated Aurora Wave -->
+  <path d="M0,120 C240,45 480,155 760,70 C940,20 1080,115 1200,65 L1200,190 L0,190 Z" fill="url(#footerAurora)">
+    <animate attributeName="opacity" values="0.32;0.72;0.32" dur="6.5s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Glowing Crescent Moon (Upper Left to balance the Header Moon) -->
+  <circle cx="155" cy="72" r="54" fill="url(#footerMoonGlow)">
+    <animate attributeName="r" values="50;58;50" dur="5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="155" cy="72" r="20" fill="#F0FDFA" />
+  <circle cx="164" cy="67" r="17.5" fill="#12123A" />
+
+  <!-- Subtle Constellation Lines -->
+  <g stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1">
+    <line x1="255" y1="45" x2="310" y2="75" />
+    <line x1="310" y1="75" x2="365" y2="40" />
+    <line x1="875" y1="48" x2="940" y2="82" />
+    <line x1="940" y1="82" x2="1015" y2="44" />
+    <line x1="1015" y1="44" x2="1075" y2="78" />
+  </g>
+
+  <!-- Twinkling Stars -->
+  <g fill="#FFFFFF">
+    <circle cx="65" cy="42" r="1.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.7s" repeatCount="indefinite" /></circle>
+    <circle cx="255" cy="45" r="1.8"><animate attributeName="opacity" values="0.9;0.25;0.9" dur="3.3s" repeatCount="indefinite" /></circle>
+    <circle cx="310" cy="75" r="1.5" fill="#A5F3FC"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.9s" repeatCount="indefinite" /></circle>
+    <circle cx="365" cy="40" r="2"><animate attributeName="opacity" values="1;0.2;1" dur="4s" repeatCount="indefinite" /></circle>
+    <circle cx="440" cy="68" r="1.3"><animate attributeName="opacity" values="0.3;0.95;0.3" dur="2.5s" repeatCount="indefinite" /></circle>
+    <circle cx="530" cy="34" r="1.6"><animate attributeName="opacity" values="0.85;0.2;0.85" dur="3.6s" repeatCount="indefinite" /></circle>
+    <circle cx="645" cy="38" r="1.4" fill="#DDD6FE"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.1s" repeatCount="indefinite" /></circle>
+    <circle cx="740" cy="52" r="1.8"><animate attributeName="opacity" values="0.9;0.25;0.9" dur="3.8s" repeatCount="indefinite" /></circle>
+    <circle cx="815" cy="32" r="1.3"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="2.4s" repeatCount="indefinite" /></circle>
+    <circle cx="875" cy="48" r="1.7"><animate attributeName="opacity" values="0.95;0.2;0.95" dur="3.4s" repeatCount="indefinite" /></circle>
+    <circle cx="940" cy="82" r="1.9" fill="#A5F3FC"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.8s" repeatCount="indefinite" /></circle>
+    <circle cx="1015" cy="44" r="1.6"><animate attributeName="opacity" values="0.8;0.25;0.8" dur="3.7s" repeatCount="indefinite" /></circle>
+    <circle cx="1075" cy="78" r="1.8" fill="#DDD6FE"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite" /></circle>
+    <circle cx="1140" cy="46" r="1.5"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.6s" repeatCount="indefinite" /></circle>
+    <circle cx="1125" cy="128" r="1.4"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.5s" repeatCount="indefinite" /></circle>
+    <circle cx="88" cy="135" r="1.3"><animate attributeName="opacity" values="0.85;0.2;0.85" dur="3s" repeatCount="indefinite" /></circle>
+  </g>
+
+  <!-- Shooting Star 1 -->
+  <g>
+    <line x1="0" y1="0" x2="68" y2="30" stroke="url(#footerMeteor)" stroke-width="2" stroke-linecap="round" />
+    <circle cx="68" cy="30" r="2" fill="#FFFFFF" />
+    <animateTransform attributeName="transform" type="translate" values="620,-25; 1090,145; 1090,145" keyTimes="0;0.28;1" dur="5.8s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.1;0.28;1" dur="5.8s" repeatCount="indefinite" />
+  </g>
+
+  <!-- Shooting Star 2 -->
+  <g>
+    <line x1="0" y1="0" x2="55" y2="24" stroke="url(#footerMeteor)" stroke-width="1.6" stroke-linecap="round" />
+    <circle cx="55" cy="24" r="1.6" fill="#A5F3FC" />
+    <animateTransform attributeName="transform" type="translate" values="200,-20; 540,120; 540,120" keyTimes="0;0.25;1" dur="7.2s" begin="2.8s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.08;0.25;1" dur="7.2s" begin="2.8s" repeatCount="indefinite" />
+  </g>
+
+  <!-- Layered Night Mountain Silhouette -->
+  <path d="M0,220 L0,165 L130,132 L285,172 L455,136 L635,174 L815,138 L995,168 L1200,130 L1200,220 Z" fill="#040717" opacity="0.88" />
+  <path d="M0,220 L0,185 L180,156 L360,188 L560,155 L765,186 L955,158 L1200,180 L1200,220 Z" fill="#02040D" />
+
+  <!-- Glowing Footer Text -->
+  <g text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="96" font-size="36" font-weight="800" letter-spacing="2" fill="url(#footerTitleGrad)" filter="url(#footerGlow)">
+      Thanks for Visiting
+      <animate attributeName="opacity" values="0.88;1;0.88" dur="3.5s" repeatCount="indefinite" />
+    </text>
+    <text x="600" y="130" font-size="15.5" font-weight="500" letter-spacing="1" fill="#CBD5E1">
+      Starlight, Clean Code &amp; Security  •  Aryan Navik (@arynn3121905)
+    </text>
+  </g>
+</svg>

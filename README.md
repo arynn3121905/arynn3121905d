@@ -1,6 +1,8 @@
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Aryan Navik Banner">
+</p>
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:6C63FF,30:4ECDC4,70:00C9FF,100:5EFCE8&text=ARYAN%20NAVIK&fontSize=60&fontAlignY=38&fontColor=ffffff&animation=fadeIn&desc=Computer%20Science%20Student%20|%20Full-Stack%20Developer%20|%20NVIDIA%206G%20Developer%20Program%20Member&descAlignY=60"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=3500&pause=1000&color=00E7FF&center=true&vCenter=true&width=900&lines=Hi+👋+I'm+Aryan+Navik;Full-Stack+Developer;NVIDIA+6G+Developer+Program+Member;Cybersecurity+Enthusiast;Always+Learning+Something+New+🚀)](https://git.io/typing-svg)
 
@@ -91,13 +93,27 @@ HTML • CSS • JavaScript • Node.js • Express.js
 
 ---
 
-# 🏅 GitHub Trophies
+## 🏅 Achievements
 
-<div align="center">
+<p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=arynn3121905&theme=algolia&no-frame=true&row=1"/>
+<img src="https://img.shields.io/badge/NVIDIA-6G%20Developer%20Program-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
 
-</div>
+<img src="https://img.shields.io/badge/Full--Stack-Developer-0A66C2?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Open%20Source-Learner-orange?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/BugLens-Creator-success?style=for-the-badge"/>
+
+</p>
+
+---
+
+## 💻 Coding
+
+<p align="center">
+<img width="500" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif">
+</p>
 
 ---
 

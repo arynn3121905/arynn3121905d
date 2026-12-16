@@ -142,11 +142,7 @@ HTML • CSS • JavaScript • Node.js • Express.js
 ---
 
 
-<div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=arynn3121905&style=for-the-badge&color=7B2CBF" />
-
-</div>
 
 <br/>
 

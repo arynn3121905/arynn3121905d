@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%">
+  <defs>
+    <!-- Deep Night Sky Gradient -->
+    <linearGradient id="nightSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030614" />
+      <stop offset="45%" stop-color="#0B102E" />
+      <stop offset="80%" stop-color="#1A1042" />
+      <stop offset="100%" stop-color="#09152E" />
+    </linearGradient>
+
+    <!-- Aurora Borealis Glow -->
+    <linearGradient id="aurora1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0" />
+      <stop offset="35%" stop-color="#00E5FF" stop-opacity="0.32" />
+      <stop offset="65%" stop-color="#9D4EDD" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#5EFCE8" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="nebulaGlow" cx="72%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#7B2CBF" stop-opacity="0.35" />
+      <stop offset="55%" stop-color="#1B1464" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#030614" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E0F7FA" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#7DF9FF" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#7DF9FF" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="meteorTrail" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="100%" stop-color="#7DF9FF" stop-opacity="1" />
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#A5F3FC" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Night Sky Base -->
+  <rect width="1200" height="340" rx="18" fill="url(#nightSky)" />
+  <rect width="1200" height="340" rx="18" fill="url(#nebulaGlow)" />
+
+  <!-- Animated Aurora Wave -->
+  <path d="M0,180 C220,90 420,250 680,140 C900,50 1060,190 1200,110 L1200,260 L0,260 Z" fill="url(#aurora1)">
+    <animate attributeName="opacity" values="0.35;0.75;0.35" dur="7s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Glowing Moon -->
+  <circle cx="1040" cy="88" r="65" fill="url(#moonGlow)">
+    <animate attributeName="r" values="62;70;62" dur="5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1040" cy="88" r="24" fill="#F0FDFA" />
+  <circle cx="1050" cy="82" r="21" fill="#0E1236" />
+
+  <!-- Constellation Lines -->
+  <g stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1">
+    <line x1="120" y1="68" x2="195" y2="95" />
+    <line x1="195" y1="95" x2="260" y2="55" />
+    <line x1="260" y1="55" x2="310" y2="112" />
+    <line x1="870" y1="60" x2="930" y2="92" />
+    <line x1="930" y1="92" x2="985" y2="54" />
+  </g>
+
+  <!-- Twinkling Stars -->
+  <g fill="#FFFFFF">
+    <circle cx="85" cy="52" r="1.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite" /></circle>
+    <circle cx="120" cy="68" r="2"><animate attributeName="opacity" values="0.9;0.3;0.9" dur="3.4s" repeatCount="indefinite" /></circle>
+    <circle cx="195" cy="95" r="1.8"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.9s" repeatCount="indefinite" /></circle>
+    <circle cx="260" cy="55" r="2.2"><animate attributeName="opacity" values="1;0.2;1" dur="4.1s" repeatCount="indefinite" /></circle>
+    <circle cx="310" cy="112" r="1.6"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.1s" repeatCount="indefinite" /></circle>
+    <circle cx="385" cy="44" r="1.3"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.3s" repeatCount="indefinite" /></circle>
+    <circle cx="445" cy="88" r="1.8"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.8s" repeatCount="indefinite" /></circle>
+    <circle cx="520" cy="42" r="1.5"><animate attributeName="opacity" values="0.9;0.25;0.9" dur="2.7s" repeatCount="indefinite" /></circle>
+    <circle cx="595" cy="76" r="2.1" fill="#A5F3FC"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.5s" repeatCount="indefinite" /></circle>
+    <circle cx="670" cy="36" r="1.2"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.4s" repeatCount="indefinite" /></circle>
+    <circle cx="745" cy="82" r="1.9" fill="#DDD6FE"><animate attributeName="opacity" values="1;0.2;1" dur="4.3s" repeatCount="indefinite" /></circle>
+    <circle cx="815" cy="48" r="1.4"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.8s" repeatCount="indefinite" /></circle>
+    <circle cx="870" cy="60" r="2"><animate attributeName="opacity" values="0.85;0.2;0.85" dur="3.6s" repeatCount="indefinite" /></circle>
+    <circle cx="930" cy="92" r="1.7"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite" /></circle>
+    <circle cx="985" cy="54" r="1.5"><animate attributeName="opacity" values="0.9;0.3;0.9" dur="3.9s" repeatCount="indefinite" /></circle>
+    <circle cx="1135" cy="64" r="1.8" fill="#A5F3FC"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" repeatCount="indefinite" /></circle>
+    <circle cx="1160" cy="145" r="1.3"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.7s" repeatCount="indefinite" /></circle>
+    <circle cx="72" cy="165" r="1.5"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.7s" repeatCount="indefinite" /></circle>
+    <circle cx="160" cy="215" r="1.2"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.9s" repeatCount="indefinite" /></circle>
+    <circle cx="1095" cy="210" r="1.6"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.3s" repeatCount="indefinite" /></circle>
+  </g>
+
+  <!-- Shooting Star 1 -->
+  <g>
+    <line x1="0" y1="0" x2="75" y2="35" stroke="url(#meteorTrail)" stroke-width="2.2" stroke-linecap="round" />
+    <circle cx="75" cy="35" r="2.2" fill="#FFFFFF" />
+    <animateTransform attributeName="transform" type="translate" values="180,-40; 720,220; 720,220" keyTimes="0;0.28;1" dur="5.5s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.1;0.28;1" dur="5.5s" repeatCount="indefinite" />
+  </g>
+
+  <!-- Shooting Star 2 -->
+  <g>
+    <line x1="0" y1="0" x2="60" y2="28" stroke="url(#meteorTrail)" stroke-width="1.8" stroke-linecap="round" />
+    <circle cx="60" cy="28" r="1.8" fill="#A5F3FC" />
+    <animateTransform attributeName="transform" type="translate" values="640,-30; 1080,185; 1080,185" keyTimes="0;0.25;1" dur="7s" begin="2.5s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.08;0.25;1" dur="7s" begin="2.5s" repeatCount="indefinite" />
+  </g>
+
+  <!-- Night Horizon Mountain Silhouette -->
+  <path d="M0,340 L0,278 L140,242 L290,282 L470,235 L650,285 L840,248 L1010,276 L1200,236 L1200,340 Z" fill="#040717" opacity="0.88" />
+  <path d="M0,340 L0,295 L190,268 L360,300 L560,265 L770,298 L960,272 L1200,292 L1200,340 Z" fill="#02040D" />
+
+  <!-- Main Text -->
+  <g text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="155" font-size="60" font-weight="800" letter-spacing="6" fill="url(#titleGrad)" filter="url(#softGlow)">
+      ARYAN NAVIK
+      <animate attributeName="opacity" values="0.9;1;0.9" dur="3.5s" repeatCount="indefinite" />
+    </text>
+    <text x="600" y="196" font-size="20" font-weight="500" letter-spacing="1.2" fill="#CBD5E1">
+      Computer Science Student  •  Full-Stack Developer  •  NVIDIA 6G Developer Program Member
+    </text>
+  </g>
+
+  <!-- Subtle Glowing Status Pill -->
+  <g transform="translate(430, 224)">
+    <rect width="340" height="32" rx="16" fill="#0F172A" fill-opacity="0.75" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="24" cy="16" r="4.5" fill="#00E5FF">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="180" y="21" text-anchor="middle" font-family="Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="600" fill="#E2E8F0">
+      Building Secure &amp; Scalable Systems
+    </text>
+  </g>
+</svg>

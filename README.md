@@ -137,6 +137,10 @@ HTML • CSS • JavaScript • Node.js • Express.js
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
+<a href="https://www.instagram.com/arynnnaviik3391/">
+  <img src="https://img.shields.io/badge/Instagram-0B1026?style=for-the-badge&logo=instagram&logoColor=E4405F"/>
+</a>
+
 </div>
 
 ---
